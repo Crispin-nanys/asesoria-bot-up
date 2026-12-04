@@ -1,0 +1,161 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 24px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.reportes-contenido {
+  width: 100%;
+}
+
+.periodo-texto {
+  font-size: 24px;
+  color: #111827;
+  margin-bottom: 22px;
+}
+
+.tabla-contenedor {
+  width: 100%;
+  border: 3px solid #111827;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.tabla-reportes {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.tabla-reportes th,
+.tabla-reportes td {
+  border-right: 2px solid #111827;
+  padding: 11px 14px;
+  font-size: 17px;
+  color: #111827;
+  vertical-align: middle;
+}
+
+.tabla-reportes th:last-child,
+.tabla-reportes td:last-child {
+  border-right: none;
+}
+
+.tabla-reportes thead th {
+  border-bottom: 3px solid #111827;
+  font-size: 21px;
+  font-weight: 400;
+  text-align: center;
+  padding: 13px 12px;
+}
+
+.tabla-reportes tbody td:nth-child(1) {
+  text-align: left;
+  line-height: 1.2;
+}
+
+.tabla-reportes tbody td:nth-child(2) {
+  text-align: center;
+}
+
+.tabla-reportes tbody td:nth-child(3),
+.tabla-reportes tbody td:nth-child(4),
+.tabla-reportes tbody td:nth-child(5) {
+  text-align: center;
+}
+
+.num-editable {
+  cursor: text;
+  outline: none;
+  transition: background-color 0.15s ease;
+}
+
+.num-editable:hover,
+.num-editable:focus {
+  background-color: #fff7ed;
+}
+
+.resumen-reportes {
+  width: 100%;
+  border: 3px solid #111827;
+  border-radius: 18px;
+  padding: 14px 24px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 18px;
+  color: #111827;
+}
+
+@media (max-width: 820px) {
+  .tabla-contenedor {
+    overflow-x: auto;
+  }
+
+  .tabla-reportes {
+    min-width: 680px;
+  }
+}

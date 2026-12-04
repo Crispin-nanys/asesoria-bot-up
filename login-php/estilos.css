@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 780px;
+  background-color: #ffffff;
+  border: 2px solid #d1d5db;
+  border-radius: 48px;
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-upslp {
+  display: block;
+  width: 165px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 40px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px 16px;
+  font-size: 18px;
+  text-align: center;
+  color: #111827;
+  background-color: #ffffff;
+  border: 2px solid #ea7c1e;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #c25e0b;
+}
+
+.btn-login {
+  margin-top: 8px;
+  padding: 10px 24px;
+  font-size: 18px;
+  color: #111827;
+  background-color: #eef3fb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: #e1e9f7;
+}

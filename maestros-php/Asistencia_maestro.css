@@ -1,0 +1,212 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 34px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.asistencia-contenido {
+  width: 100%;
+}
+
+.oculto {
+  display: none;
+}
+
+.mensaje-vacio {
+  margin-top: 32px;
+  font-size: 20px;
+  color: #374151;
+}
+
+.enlace-agenda {
+  color: #0b3b78;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.enlace-agenda:hover {
+  text-decoration: underline;
+}
+
+.asistencia-columnas-header {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 24px;
+  margin-bottom: 14px;
+}
+
+.encabezado-checks {
+  display: flex;
+  width: 260px;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.col-titulo {
+  flex: 1;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 400;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.asistencia-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.asistencia-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  background-color: #ea8824;
+  border-radius: 16px;
+  padding: 14px 24px;
+  color: #111827;
+}
+
+.asistencia-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.asistencia-materia {
+  font-size: 23px;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+.asistencia-linea-alumno {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.asistencia-linea-horario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 44px;
+  font-size: 15px;
+}
+
+.asistencia-controles {
+  display: flex;
+  width: 260px;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.celda-check {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.check-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.check-box input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 58px;
+  height: 58px;
+  cursor: pointer;
+}
+
+.check-cuadro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.check-box input[type="radio"]:checked + .check-cuadro {
+  background-color: #0b3b78;
+}
+
+.check-box input[type="radio"]:checked + .check-cuadro::after {
+  content: "✓";
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.check-box:hover .check-cuadro {
+  transform: scale(1.03);
+}

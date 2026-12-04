@@ -1,0 +1,109 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.asesorias-lista {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.asesoria-item {
+  width: 100%;
+  background-color: #ea8824;
+  border-radius: 16px;
+  padding: 16px 24px;
+  color: #111827;
+}
+
+.asesoria-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.asesoria-titulo {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.asesoria-cupo {
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.asesoria-modalidad {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.asesoria-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  font-size: 17px;
+}

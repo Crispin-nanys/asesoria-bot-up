@@ -1,0 +1,255 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 24px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.agenda-contenido {
+  width: 100%;
+  position: relative;
+}
+
+.toggle-materias,
+.radio-materia {
+  display: none;
+}
+
+.barra-filtro {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.btn-materias {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #0073ff;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.flecha-materias {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.titulo-materia-actual {
+  display: none;
+  font-size: 24px;
+  font-weight: 400;
+  color: #111827;
+}
+
+.menu-materias {
+  display: none;
+  list-style: none;
+  position: absolute;
+  top: 68px;
+  left: 0;
+  z-index: 10;
+  width: 340px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.toggle-materias:checked ~ .menu-materias {
+  display: block;
+}
+
+.opcion-materia {
+  display: block;
+  color: #374151;
+  font-size: 20px;
+  padding: 14px 24px;
+  border-bottom: 1px solid #f3f4f6;
+  cursor: pointer;
+}
+
+.menu-materias li:last-child .opcion-materia {
+  border-bottom: none;
+}
+
+.opcion-materia:hover {
+  background-color: #efefef;
+  color: #1f2937;
+}
+
+.asesorias-lista {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.asesoria-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  background-color: #ea8824;
+  border-radius: 16px;
+  padding: 16px 24px;
+  color: #111827;
+  text-decoration: none;
+}
+
+.asesoria-item,
+.asesoria-item * {
+  text-decoration: none;
+}
+
+.asesoria-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.asesoria-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.asesoria-titulo {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.asesoria-modalidad {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.asesoria-cuerpo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.asesoria-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  font-size: 17px;
+}
+
+.asesoria-lado-derecho {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.asesoria-cupo {
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.flecha-detalle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  font-size: 28px;
+  color: #111827;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.flecha-detalle:hover {
+  color: #0b3b78;
+  text-decoration: none;
+}
+
+#mat-seguridad:checked ~ .barra-filtro .titulo-seguridad,
+#mat-seguridad:checked ~ .lista-seguridad {
+  display: flex;
+}
+
+#mat-analisis:checked ~ .barra-filtro .titulo-analisis,
+#mat-analisis:checked ~ .lista-analisis {
+  display: flex;
+}
+
+#mat-forense:checked ~ .barra-filtro .titulo-forense,
+#mat-forense:checked ~ .lista-forense {
+  display: flex;
+}

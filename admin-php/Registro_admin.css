@@ -1,0 +1,232 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.registro-contenido {
+  width: 100%;
+  position: relative;
+}
+
+.selector-inscripcion {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.btn-inscripcion {
+  border: none;
+  background-color: #0073ff;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.flecha-inscripcion {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.menu-inscripcion {
+  list-style: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: 240px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  z-index: 20;
+}
+
+.opcion-rol {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #f3f4f6;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 20px;
+  text-align: left;
+  padding: 14px 22px;
+  cursor: pointer;
+}
+
+.menu-inscripcion li:last-child .opcion-rol {
+  border-bottom: none;
+}
+
+.opcion-rol:hover {
+  background-color: #efefef;
+}
+
+.formulario-registro {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label-registro {
+  font-size: 22px;
+  color: #111827;
+  font-weight: 400;
+}
+
+.input-registro {
+  width: 100%;
+  height: 50px;
+  border: 2px solid #111827;
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 18px;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.acciones-registro {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.btn-aceptar {
+  border: none;
+  background-color: #88b814;
+  color: #ffffff;
+  font-size: 22px;
+  padding: 10px 30px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.btn-aceptar:hover {
+  filter: brightness(0.95);
+  transform: scale(1.02);
+}
+
+/* Modal de aviso */
+.oculto {
+  display: none !important;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 60;
+}
+
+.modal-aviso {
+  width: 470px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border: 2px solid #111827;
+  border-radius: 24px;
+  padding: 24px 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.texto-aviso {
+  font-size: 22px;
+  color: #111827;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.btn-ok {
+  border: none;
+  background-color: #2b2d30;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 8px 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.btn-ok:hover {
+  background-color: #0b3b78;
+}

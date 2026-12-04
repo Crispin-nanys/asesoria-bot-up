@@ -1,0 +1,257 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.pantalla-completa {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px 40px 40px;
+}
+
+.top-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 26px;
+}
+
+.logo-upslp {
+  display: block;
+  width: 105px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nav-pill-bar {
+  flex: 1;
+  background-color: #ea8824;
+  border-radius: 14px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #2b2d30;
+  padding: 8px 28px;
+  border-radius: 999px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.nav-btn-active {
+  background-color: #0b3b78;
+}
+
+.materias-contenido {
+  width: 100%;
+}
+
+.barra-superior-materias {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.periodo-texto {
+  font-size: 24px;
+  color: #111827;
+}
+
+.btn-nueva-materia {
+  border: none;
+  background-color: #88b814;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  padding: 10px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.btn-nueva-materia:hover {
+  filter: brightness(0.95);
+  transform: scale(1.02);
+}
+
+.grid-materias {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 26px;
+  width: 100%;
+}
+
+.tarjeta-materia {
+  background-color: #ffffff;
+  border: 2px solid #111827;
+  border-radius: 20px;
+  padding: 16px 22px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.materia-nombre {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+  line-height: 1.18;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.materia-dato {
+  font-size: 17px;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.materia-acciones {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 8px;
+  padding: 0 18px;
+}
+
+.btn-icono {
+  border: none;
+  background: transparent;
+  font-size: 30px;
+  line-height: 1;
+  color: #1f2328;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 8px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.btn-icono:hover {
+  background-color: #f3f4f6;
+  transform: scale(1.08);
+}
+
+/* Modales */
+.oculto {
+  display: none !important;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 50;
+}
+
+.modal-caja {
+  width: 470px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border: 2px solid #111827;
+  border-radius: 24px;
+  padding: 26px 32px 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label-modal {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.input-modal {
+  width: 100%;
+  height: 46px;
+  border: 2px solid #111827;
+  border-radius: 12px;
+  padding: 0 14px;
+  font-size: 18px;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.botones-modal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.btn-modal {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 30px;
+  font-size: 22px;
+  color: #ffffff;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.btn-modal:hover {
+  filter: brightness(0.95);
+  transform: scale(1.02);
+}
+
+.btn-aceptar {
+  background-color: #88b814;
+}
+
+.btn-cancelar {
+  background-color: #b80c00;
+}
+
+@media (max-width: 960px) {
+  .grid-materias {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-materias {
+    grid-template-columns: 1fr;
+  }
+}
